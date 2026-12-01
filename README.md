@@ -23,7 +23,7 @@ O clássico **jogo da cobrinha** (Snake) em Python com Pygame — com **10 tipos
 
 > A cobra não pode voltar direto para trás (ex.: ao ir para a direita, não é possível ir para a esquerda no mesmo passo).
 
-## 🚀 Requisitos e execução
+## Requisitos e execução
 
 - **Python 3.7+**
 - **Pygame** (`pip install pygame`)
